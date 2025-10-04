@@ -1,0 +1,147 @@
+*{
+    padding: 0px;
+    margin: 0px;
+
+}
+.nav {
+    border:2px solid green;
+    height:100%px;
+    width:100%;
+    display:flex;
+    flex-direction: row;
+    justify-content:space-between;
+    background-color: lightskyblue;
+    padding-top: 20px;
+
+
+
+
+}
+.logo {
+    
+    margin-top:-10px;
+    display:flex;
+    flex-direction:column;
+    margin-left:10px;
+
+    
+
+}
+.logo img {
+    
+    height:70px;
+width:70px;
+border-radius:10px;
+    
+}   
+.logo span{
+    text-align: center;
+}
+
+#menu{
+    background-color: aqua;
+}
+#rice{
+    color: blueviolet;
+    background-color: aquamarine;
+}
+#aloo{
+    color: black;
+    background-color: burlywood;
+}
+.profile a{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-decoration: none;
+    color: rgb(8, 64, 113);
+    margin-right: 20px;  
+}
+.profile a:hover{
+    color: rgb(162, 16, 162);
+    transform: scale(1.2);
+}
+
+.user span, .user {
+    display: flex;
+    justify-content: center;
+}
+.food-element{
+
+background-color: rgb(220, 230, 230);
+display:flex;
+flex-direction:row;
+gap:20px;
+}
+
+.food-element:hover{
+    
+
+}
+.title{
+    padding-left: 40px;
+}
+
+
+.felm{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+}
+.felm img{
+    height: 50px;
+    width: 50px;
+    border-radius:10px; 
+    
+}
+#felm1 img{
+    height:50px;
+    width:50px;
+    background-color: rgb(230, 231, 227);
+
+}
+.felm:hover{
+    color: rgb(150, 230, 20);
+}
+.eat{
+    display:flex;
+    flex-direction:row;
+    gap: 25px;
+    padding-left: 40px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    padding-top: 20px;
+
+}
+.eat::-webkit-scrollbar{
+    display: none;
+    -webkit-appearance: none;
+}
+
+
+
+
+
+    .food{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+    margin-top: 40px;
+    
+    
+}
+.food img{
+    height: 300px;
+    width: 150px;
+    min-width: 250px;
+    border-radius: 20px;
+
+}
+.food:hover{
+    transform: scale(1.2);
+    transition: all 0.3s ease-in-out;
+
+}
